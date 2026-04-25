@@ -1,0 +1,28 @@
+{
+  "langrev": "1",
+  "warnings": [
+    "no-unused"
+  ],
+  "dependency-search-paths": [],
+  "features": [],
+  "dependencies": [],
+  "authors": [
+    "Mathis Laroche <ecomath360@gmail.com>"
+  ],
+  "version": "0.1.0",
+  "sources": [
+    "src/**"
+  ],
+  "test-sources": [
+    "test/**"
+  ],
+  "build-dir": "build",
+  "output": "build",
+  "targets": {
+    "derive": {
+      "type": "static-lib"
+    }
+  },
+  "cpu": "generic",
+  "opt": "O0"
+}
